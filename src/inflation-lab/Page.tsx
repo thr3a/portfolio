@@ -8,6 +8,7 @@ import { LoadingState } from './components/LoadingState';
 import { PriceInputForm } from './components/PriceInputForm';
 import { useInflationData } from './hooks/useInflationData';
 import type { InflationResult } from './types';
+import { findByYearOrLatest } from './utils';
 
 export default function InflationLab() {
   useDocumentTitle('インフレーションラボ');
@@ -15,7 +16,7 @@ export default function InflationLab() {
   const { bigMacData, minimumWageData, loading, error } = useInflationData();
 
   const [pastYear, setPastYear] = useState<number | null>(2000);
-  const [currentYear, setCurrentYear] = useState<number | null>(2025);
+  const [currentYear, setCurrentYear] = useState<number | null>(() => new Date().getFullYear());
   const [pastPrice, setPastPrice] = useState<number | null>(0);
   const [currentPrice, setCurrentPrice] = useState<number | null>(0);
   const [result, setResult] = useState<InflationResult | null>(null);
@@ -25,13 +26,12 @@ export default function InflationLab() {
       return;
     }
 
-    // ビッグマックの価格を取得
-    const bigMacPast = bigMacData.find((d) => d.year === pastYear);
-    const bigMacCurrent = bigMacData.find((d) => d.year === currentYear);
+    const bigMacPast = findByYearOrLatest(bigMacData, pastYear);
+    const bigMacCurrent = findByYearOrLatest(bigMacData, currentYear);
 
-    // 最低賃金を取得（東京のみ）
-    const minimumWagePast = minimumWageData.find((d) => d.prefecture === '東京' && d.year === pastYear);
-    const minimumWageCurrent = minimumWageData.find((d) => d.prefecture === '東京' && d.year === currentYear);
+    const tokyoMinimumWageData = minimumWageData.filter((d) => d.prefecture === '東京');
+    const minimumWagePast = findByYearOrLatest(tokyoMinimumWageData, pastYear);
+    const minimumWageCurrent = findByYearOrLatest(tokyoMinimumWageData, currentYear);
 
     if (!bigMacPast || !bigMacCurrent || !minimumWagePast || !minimumWageCurrent) {
       return;

@@ -1,7 +1,8 @@
 import { Box, Button, Group, NumberInput, Paper, Select, Stack, Text } from '@mantine/core';
 import { PresetButtons } from './PresetButtons';
 
-const YEARS = Array.from({ length: 26 }, (_, i) => 2000 + i);
+// 2000年から来年まで
+const YEARS = Array.from({ length: new Date().getFullYear() - 2000 + 2 }, (_, i) => 2000 + i);
 
 type PriceInputFormProps = {
   pastYear: number | null;

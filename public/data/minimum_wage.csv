@@ -1,4 +1,5 @@
 prefecture,prefecture_en,year,minimum_wage
+北海道,hokkaido,2026,1131
 北海道,hokkaido,2025,1075
 北海道,hokkaido,2024,1010
 北海道,hokkaido,2023,960
@@ -48,6 +49,7 @@ prefecture,prefecture_en,year,minimum_wage
 北海道,hokkaido,1979,314
 北海道,hokkaido,1978,295
 北海道,hokkaido,1977,277
+青森,aomori,2026,1090
 青森,aomori,2025,1029
 青森,aomori,2024,953
 青森,aomori,2023,898
@@ -97,6 +99,7 @@ prefecture,prefecture_en,year,minimum_wage
 青森,aomori,1979,297
 青森,aomori,1978,279
 青森,aomori,1977,261
+岩手,iwate,2026,1090
 岩手,iwate,2025,1031
 岩手,iwate,2024,952
 岩手,iwate,2023,893
@@ -146,6 +149,7 @@ prefecture,prefecture_en,year,minimum_wage
 岩手,iwate,1979,297
 岩手,iwate,1978,279
 岩手,iwate,1977,261
+宮城,miyagi,2026,1098
 宮城,miyagi,2025,1038
 宮城,miyagi,2024,973
 宮城,miyagi,2023,923
@@ -195,6 +199,7 @@ prefecture,prefecture_en,year,minimum_wage
 宮城,miyagi,1979,307
 宮城,miyagi,1978,289
 宮城,miyagi,1977,271
+秋田,akita,2026,1090
 秋田,akita,2025,1031
 秋田,akita,2024,951
 秋田,akita,2023,897
@@ -244,6 +249,7 @@ prefecture,prefecture_en,year,minimum_wage
 秋田,akita,1979,297
 秋田,akita,1978,279
 秋田,akita,1977,262
+山形,yamagata,2026,1092
 山形,yamagata,2025,1032
 山形,yamagata,2024,955
 山形,yamagata,2023,900
@@ -293,6 +299,7 @@ prefecture,prefecture_en,year,minimum_wage
 山形,yamagata,1979,298
 山形,yamagata,1978,280
 山形,yamagata,1977,262
+福島,fukushima,2026,1094
 福島,fukushima,2025,1033
 福島,fukushima,2024,955
 福島,fukushima,2023,900
@@ -342,6 +349,7 @@ prefecture,prefecture_en,year,minimum_wage
 福島,fukushima,1979,302
 福島,fukushima,1978,284
 福島,fukushima,1977,266
+茨城,ibaraki,2026,1136
 茨城,ibaraki,2025,1074
 茨城,ibaraki,2024,1005
 茨城,ibaraki,2023,953
@@ -391,6 +399,7 @@ prefecture,prefecture_en,year,minimum_wage
 茨城,ibaraki,1979,5
 茨城,ibaraki,1978,302
 茨城,ibaraki,1977,5
+栃木,tochigi,2026,1125
 栃木,tochigi,2025,1068
 栃木,tochigi,2024,1004
 栃木,tochigi,2023,954
@@ -440,6 +449,7 @@ prefecture,prefecture_en,year,minimum_wage
 栃木,tochigi,1979,320
 栃木,tochigi,1978,302
 栃木,tochigi,1977,284
+群馬,gunma,2026,1120
 群馬,gunma,2025,1063
 群馬,gunma,2024,985
 群馬,gunma,2023,935
@@ -489,6 +499,7 @@ prefecture,prefecture_en,year,minimum_wage
 群馬,gunma,1979,320
 群馬,gunma,1978,302
 群馬,gunma,1977,284
+埼玉,saitama,2026,1196
 埼玉,saitama,2025,1141
 埼玉,saitama,2024,1078
 埼玉,saitama,2023,1028
@@ -538,6 +549,7 @@ prefecture,prefecture_en,year,minimum_wage
 埼玉,saitama,1979,336
 埼玉,saitama,1978,25
 埼玉,saitama,1977,5
+千葉,chiba,2026,1195
 千葉,chiba,2025,1140
 千葉,chiba,2024,1076
 千葉,chiba,2023,1026
@@ -587,6 +599,7 @@ prefecture,prefecture_en,year,minimum_wage
 千葉,chiba,1979,337
 千葉,chiba,1978,318
 千葉,chiba,1977,299
+東京,tokyo,2026,1280
 東京,tokyo,2025,1226
 東京,tokyo,2024,1163
 東京,tokyo,2023,1113
@@ -636,6 +649,7 @@ prefecture,prefecture_en,year,minimum_wage
 東京,tokyo,1979,382
 東京,tokyo,1978,365
 東京,tokyo,1977,345
+神奈川,kanagawa,2026,1279
 神奈川,kanagawa,2025,1225
 神奈川,kanagawa,2024,1162
 神奈川,kanagawa,2023,1112
@@ -685,6 +699,7 @@ prefecture,prefecture_en,year,minimum_wage
 神奈川,kanagawa,1979,349
 神奈川,kanagawa,1978,329
 神奈川,kanagawa,1977,309
+新潟,niigata,2026,1108
 新潟,niigata,2025,1050
 新潟,niigata,2024,985
 新潟,niigata,2023,931
@@ -734,6 +749,7 @@ prefecture,prefecture_en,year,minimum_wage
 新潟,niigata,1979,319
 新潟,niigata,1978,301
 新潟,niigata,1977,281
+富山,toyama,2026,1119
 富山,toyama,2025,1062
 富山,toyama,2024,998
 富山,toyama,2023,948
@@ -783,6 +799,7 @@ prefecture,prefecture_en,year,minimum_wage
 富山,toyama,1979,322
 富山,toyama,1978,304
 富山,toyama,1977,285
+石川,ishikawa,2026,1113
 石川,ishikawa,2025,1054
 石川,ishikawa,2024,984
 石川,ishikawa,2023,933
@@ -832,6 +849,7 @@ prefecture,prefecture_en,year,minimum_wage
 石川,ishikawa,1979,322
 石川,ishikawa,1978,307
 石川,ishikawa,1977,285
+福井,fukui,2026,1112
 福井,fukui,2025,1053
 福井,fukui,2024,984
 福井,fukui,2023,931
@@ -881,6 +899,7 @@ prefecture,prefecture_en,year,minimum_wage
 福井,fukui,1979,320
 福井,fukui,1978,300
 福井,fukui,1977,282
+山梨,yamanashi,2026,1113
 山梨,yamanashi,2025,1052
 山梨,yamanashi,2024,988
 山梨,yamanashi,2023,938
@@ -930,6 +949,7 @@ prefecture,prefecture_en,year,minimum_wage
 山梨,yamanashi,1979,323
 山梨,yamanashi,1978,304
 山梨,yamanashi,1977,286
+長野,nagano,2026,1117
 長野,nagano,2025,1061
 長野,nagano,2024,998
 長野,nagano,2023,948
@@ -979,6 +999,7 @@ prefecture,prefecture_en,year,minimum_wage
 長野,nagano,1979,323
 長野,nagano,1978,304
 長野,nagano,1977,286
+岐阜,gifu,2026,1121
 岐阜,gifu,2025,1065
 岐阜,gifu,2024,1001
 岐阜,gifu,2023,950
@@ -1028,6 +1049,7 @@ prefecture,prefecture_en,year,minimum_wage
 岐阜,gifu,1979,332
 岐阜,gifu,1978,75
 岐阜,gifu,1977,293
+静岡,shizuoka,2026,1154
 静岡,shizuoka,2025,1097
 静岡,shizuoka,2024,1034
 静岡,shizuoka,2023,984
@@ -1077,6 +1099,7 @@ prefecture,prefecture_en,year,minimum_wage
 静岡,shizuoka,1979,332
 静岡,shizuoka,1978,5
 静岡,shizuoka,1977,294
+愛知,aichi,2026,1195
 愛知,aichi,2025,1140
 愛知,aichi,2024,1077
 愛知,aichi,2023,1027
@@ -1126,6 +1149,7 @@ prefecture,prefecture_en,year,minimum_wage
 愛知,aichi,1979,38
 愛知,aichi,1978,88
 愛知,aichi,1977,302
+三重,mie,2026,1143
 三重,mie,2025,1087
 三重,mie,2024,1023
 三重,mie,2023,973
@@ -1175,6 +1199,7 @@ prefecture,prefecture_en,year,minimum_wage
 三重,mie,1979,332
 三重,mie,1978,312
 三重,mie,1977,293
+滋賀,shiga,2026,1136
 滋賀,shiga,2025,1080
 滋賀,shiga,2024,1017
 滋賀,shiga,2023,967
@@ -1224,6 +1249,7 @@ prefecture,prefecture_en,year,minimum_wage
 滋賀,shiga,1979,319
 滋賀,shiga,1978,300
 滋賀,shiga,1977,282
+京都,kyoto,2026,1180
 京都,kyoto,2025,1122
 京都,kyoto,2024,1058
 京都,kyoto,2023,1008
@@ -1262,6 +1288,7 @@ prefecture,prefecture_en,year,minimum_wage
 京都,kyoto,1990,527
 京都,kyoto,1978,315
 京都,kyoto,1977,296
+大阪,osaka,2026,1231
 大阪,osaka,2025,1177
 大阪,osaka,2024,1114
 大阪,osaka,2023,1064
@@ -1311,6 +1338,7 @@ prefecture,prefecture_en,year,minimum_wage
 大阪,osaka,1979,350
 大阪,osaka,1978,330
 大阪,osaka,1977,315
+兵庫,hyogo,2026,1172
 兵庫,hyogo,2025,1116
 兵庫,hyogo,2024,1052
 兵庫,hyogo,2023,1001
@@ -1360,6 +1388,7 @@ prefecture,prefecture_en,year,minimum_wage
 兵庫,hyogo,1979,335
 兵庫,hyogo,1978,315
 兵庫,hyogo,1977,296
+奈良,nara,2026,1107
 奈良,nara,2025,1051
 奈良,nara,2024,986
 奈良,nara,2023,936
@@ -1409,6 +1438,7 @@ prefecture,prefecture_en,year,minimum_wage
 奈良,nara,1979,313
 奈良,nara,1978,294
 奈良,nara,1977,276
+和歌山,wakayama,2026,1101
 和歌山,wakayama,2025,1045
 和歌山,wakayama,2024,980
 和歌山,wakayama,2023,929
@@ -1458,6 +1488,7 @@ prefecture,prefecture_en,year,minimum_wage
 和歌山,wakayama,1979,322
 和歌山,wakayama,1978,304
 和歌山,wakayama,1977,286
+鳥取,tottori,2026,1090
 鳥取,tottori,2025,1030
 鳥取,tottori,2024,957
 鳥取,tottori,2023,900
@@ -1507,6 +1538,7 @@ prefecture,prefecture_en,year,minimum_wage
 鳥取,tottori,1979,304
 鳥取,tottori,1978,286
 鳥取,tottori,1977,268
+島根,shimane,2026,1092
 島根,shimane,2025,1033
 島根,shimane,2024,962
 島根,shimane,2023,904
@@ -1556,6 +1588,7 @@ prefecture,prefecture_en,year,minimum_wage
 島根,shimane,1979,302
 島根,shimane,1978,287
 島根,shimane,1977,270
+岡山,okayama,2026,1104
 岡山,okayama,2025,1047
 岡山,okayama,2024,982
 岡山,okayama,2023,932
@@ -1605,6 +1638,7 @@ prefecture,prefecture_en,year,minimum_wage
 岡山,okayama,1979,314
 岡山,okayama,1978,296
 岡山,okayama,1977,277
+広島,hiroshima,2026,1141
 広島,hiroshima,2025,1085
 広島,hiroshima,2024,1020
 広島,hiroshima,2023,970
@@ -1654,6 +1688,7 @@ prefecture,prefecture_en,year,minimum_wage
 広島,hiroshima,1979,315
 広島,hiroshima,1978,296
 広島,hiroshima,1977,278
+山口,yamaguchi,2026,1101
 山口,yamaguchi,2025,1043
 山口,yamaguchi,2024,979
 山口,yamaguchi,2023,928
@@ -1703,6 +1738,7 @@ prefecture,prefecture_en,year,minimum_wage
 山口,yamaguchi,1979,313
 山口,yamaguchi,1978,295
 山口,yamaguchi,1977,276
+徳島,tokushima,2026,1103
 徳島,tokushima,2025,1046
 徳島,tokushima,2024,980
 徳島,tokushima,2023,896
@@ -1752,6 +1788,7 @@ prefecture,prefecture_en,year,minimum_wage
 徳島,tokushima,1979,304
 徳島,tokushima,1978,286
 徳島,tokushima,1977,268
+香川,kagawa,2026,1092
 香川,kagawa,2025,1036
 香川,kagawa,2024,970
 香川,kagawa,2023,918
@@ -1801,6 +1838,7 @@ prefecture,prefecture_en,year,minimum_wage
 香川,kagawa,1979,304
 香川,kagawa,1978,286
 香川,kagawa,1977,268
+愛媛,ehime,2026,1093
 愛媛,ehime,2025,1033
 愛媛,ehime,2024,956
 愛媛,ehime,2023,897
@@ -1850,6 +1888,7 @@ prefecture,prefecture_en,year,minimum_wage
 愛媛,ehime,1979,304
 愛媛,ehime,1978,286
 愛媛,ehime,1977,268
+高知,kochi,2026,1086
 高知,kochi,2025,1023
 高知,kochi,2024,952
 高知,kochi,2023,897
@@ -1899,6 +1938,7 @@ prefecture,prefecture_en,year,minimum_wage
 高知,kochi,1979,305
 高知,kochi,1978,287
 高知,kochi,1977,269
+福岡,fukuoka,2026,1114
 福岡,fukuoka,2025,1057
 福岡,fukuoka,2024,992
 福岡,fukuoka,2023,941
@@ -1948,6 +1988,7 @@ prefecture,prefecture_en,year,minimum_wage
 福岡,fukuoka,1979,319
 福岡,fukuoka,1978,300
 福岡,fukuoka,1977,280
+佐賀,saga,2026,1095
 佐賀,saga,2025,1030
 佐賀,saga,2024,956
 佐賀,saga,2023,900
@@ -1997,6 +2038,7 @@ prefecture,prefecture_en,year,minimum_wage
 佐賀,saga,1979,297
 佐賀,saga,1978,280
 佐賀,saga,1977,261
+長崎,nagasaki,2026,1087
 長崎,nagasaki,2025,1031
 長崎,nagasaki,2024,953
 長崎,nagasaki,2023,898
@@ -2046,6 +2088,7 @@ prefecture,prefecture_en,year,minimum_wage
 長崎,nagasaki,1979,297
 長崎,nagasaki,1978,280
 長崎,nagasaki,1977,261
+熊本,kumamoto,2026,1092
 熊本,kumamoto,2025,1034
 熊本,kumamoto,2024,952
 熊本,kumamoto,2023,898
@@ -2095,6 +2138,7 @@ prefecture,prefecture_en,year,minimum_wage
 熊本,kumamoto,1979,297
 熊本,kumamoto,1978,280
 熊本,kumamoto,1977,261
+大分,oita,2026,1096
 大分,oita,2025,1035
 大分,oita,2024,954
 大分,oita,2023,899
@@ -2144,6 +2188,7 @@ prefecture,prefecture_en,year,minimum_wage
 大分,oita,1979,297
 大分,oita,1978,279
 大分,oita,1977,261
+宮崎,miyazaki,2026,1085
 宮崎,miyazaki,2025,1023
 宮崎,miyazaki,2024,952
 宮崎,miyazaki,2023,897
@@ -2193,6 +2238,7 @@ prefecture,prefecture_en,year,minimum_wage
 宮崎,miyazaki,1979,297
 宮崎,miyazaki,1978,280
 宮崎,miyazaki,1977,261
+鹿児島,kagoshima,2026,1090
 鹿児島,kagoshima,2025,1026
 鹿児島,kagoshima,2024,953
 鹿児島,kagoshima,2023,897
@@ -2242,6 +2288,7 @@ prefecture,prefecture_en,year,minimum_wage
 鹿児島,kagoshima,1979,297
 鹿児島,kagoshima,1978,279
 鹿児島,kagoshima,1977,261
+沖縄,okinawa,2026,1086
 沖縄,okinawa,2025,1023
 沖縄,okinawa,2024,952
 沖縄,okinawa,2023,896
@@ -2291,6 +2338,7 @@ prefecture,prefecture_en,year,minimum_wage
 沖縄,okinawa,1979,297
 沖縄,okinawa,1978,280
 沖縄,okinawa,1977,261
+全国加重平均,zenkoku,2026,1177
 全国加重平均,zenkoku,2025,1121
 全国加重平均,zenkoku,2024,1055
 全国加重平均,zenkoku,2023,1004

@@ -17,15 +17,22 @@ const PRESETS: PresetData[] = [
     label: '切手の価格',
     pastYear: 2000,
     pastPrice: 50,
-    currentYear: 2025,
+    currentYear: 2027,
     currentPrice: 85
   },
   {
-    label: 'コメ5kg',
+    label: 'コメ5kg(2025)',
     pastYear: 2000,
     pastPrice: 1978,
     currentYear: 2025,
     currentPrice: 4416
+  },
+  {
+    label: '崎陽軒シウマイ弁当',
+    pastYear: 2007,
+    pastPrice: 740,
+    currentYear: 2027,
+    currentPrice: 1210
   }
 ];
 
