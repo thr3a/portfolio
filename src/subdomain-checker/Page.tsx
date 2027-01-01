@@ -1,10 +1,12 @@
-import { Alert, Container, MantineProvider, SegmentedControl, Stack, Text, Title } from '@mantine/core';
+import { Alert, Container, Divider, MantineProvider, SegmentedControl, Stack, Text, Title } from '@mantine/core';
 import { useDocumentTitle } from '@mantine/hooks';
 import { useState } from 'react';
 import { theme } from '../theme';
+import { AttackOrder } from './components/AttackOrder';
 import { CheckForm } from './components/CheckForm';
+import { JudgeLogic } from './components/JudgeLogic';
 import { ResultTable } from './components/ResultTable';
-import { useRanks } from './hooks/useRanks';
+import { useDictionary } from './hooks/useDictionary';
 import { judge, sortJudgements } from './judge';
 import type { Judgement, SortOrder } from './types';
 
@@ -17,13 +19,13 @@ const SORT_OPTIONS: { value: SortOrder; label: string }[] = [
 const SubdomainCheckerPage = () => {
   useDocumentTitle('サブドメイン推測チェッカー');
 
-  const { ranks, error } = useRanks();
+  const { dictionary, error } = useDictionary();
   const [judgements, setJudgements] = useState<Judgement[]>([]);
   const [sortOrder, setSortOrder] = useState<SortOrder>('severity');
 
   const handleCheck = (candidates: string[]) => {
-    if (ranks === null) return;
-    setJudgements(candidates.map((name) => judge(name, ranks)));
+    if (dictionary === null) return;
+    setJudgements(candidates.map((name) => judge(name, dictionary)));
   };
 
   return (
@@ -37,8 +39,12 @@ const SubdomainCheckerPage = () => {
             </Text>
           </Stack>
           {error && <Alert color='red'>{error}</Alert>}
-          <CheckForm loading={ranks === null && error === null} disabled={ranks === null} onCheck={handleCheck} />
-          {judgements.length > 0 && (
+          <CheckForm
+            loading={dictionary === null && error === null}
+            disabled={dictionary === null}
+            onCheck={handleCheck}
+          />
+          {dictionary !== null && judgements.length > 0 && (
             <Stack gap='sm'>
               <SegmentedControl
                 aria-label='並び順'
@@ -47,9 +53,12 @@ const SubdomainCheckerPage = () => {
                 onChange={setSortOrder}
                 style={{ alignSelf: 'flex-start' }}
               />
-              <ResultTable judgements={sortJudgements(judgements, sortOrder)} />
+              <ResultTable judgements={sortJudgements(judgements, sortOrder)} dictionary={dictionary} />
             </Stack>
           )}
+          <Divider />
+          <AttackOrder />
+          <JudgeLogic />
         </Stack>
       </Container>
     </MantineProvider>

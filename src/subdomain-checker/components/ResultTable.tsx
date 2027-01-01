@@ -1,7 +1,8 @@
 import { Group, SimpleGrid, Table, Text, UnstyledButton } from '@mantine/core';
 import { IconChevronDown, IconChevronRight } from '@tabler/icons-react';
 import { Fragment, useState } from 'react';
-import type { Judgement } from '../types';
+import { formatRank } from '../judge';
+import type { Dictionary, Judgement } from '../types';
 import { DerivedNames } from './DerivedNames';
 import { Evidence } from './Evidence';
 import { Explanation } from './Explanation';
@@ -9,9 +10,10 @@ import { LevelBadge } from './LevelBadge';
 
 type ResultTableProps = {
   judgements: Judgement[];
+  dictionary: Dictionary;
 };
 
-export const ResultTable = ({ judgements }: ResultTableProps) => {
+export const ResultTable = ({ judgements, dictionary }: ResultTableProps) => {
   const [openedName, setOpenedName] = useState<string | null>(null);
 
   return (
@@ -44,7 +46,7 @@ export const ResultTable = ({ judgements }: ResultTableProps) => {
                   <LevelBadge level={judgement.level} />
                 </Table.Td>
                 <Table.Td visibleFrom='sm' style={{ whiteSpace: 'nowrap' }}>
-                  {judgement.rank === null ? '-' : `${judgement.rank.toLocaleString()}位`}
+                  {judgement.rank === null ? '-' : formatRank(judgement.rank)}
                 </Table.Td>
                 <Table.Td style={{ overflowWrap: 'anywhere' }}>
                   <Explanation judgement={judgement} />
@@ -55,7 +57,7 @@ export const ResultTable = ({ judgements }: ResultTableProps) => {
                   <Table.Td colSpan={4} p='md'>
                     <SimpleGrid cols={{ base: 1, sm: 2 }}>
                       <Evidence judgement={judgement} />
-                      <DerivedNames name={judgement.name} />
+                      <DerivedNames name={judgement.name} dictionary={dictionary} />
                     </SimpleGrid>
                   </Table.Td>
                 </Table.Tr>

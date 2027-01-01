@@ -1,12 +1,10 @@
 import { Text } from '@mantine/core';
+import { describeSeed } from '../judge';
 import type { Derivation } from '../types';
 
 type DerivationTextProps = {
   derivation: Derivation;
 };
-
-const describeSeed = (derivation: Derivation): string =>
-  derivation.seedRank === null ? 'リスト外' : `${derivation.seedRank.toLocaleString()}位`;
 
 export const DerivationText = ({ derivation }: DerivationTextProps) => {
   return (
@@ -14,7 +12,7 @@ export const DerivationText = ({ derivation }: DerivationTextProps) => {
       <Text span fw='bold' inherit>
         {derivation.seed}
       </Text>
-      （{describeSeed(derivation)}）+{' '}
+      （{describeSeed(derivation)}）{derivation.replaced === null ? '+ ' : `の ${derivation.replaced} → `}
       <Text span fw='bold' inherit>
         {derivation.token}
       </Text>

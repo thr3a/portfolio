@@ -1,4 +1,5 @@
 import { Code, Group, Stack, Text } from '@mantine/core';
+import { formatRank } from '../judge';
 import type { Judgement } from '../types';
 import { DerivationText } from './DerivationText';
 
@@ -12,7 +13,13 @@ export const Evidence = ({ judgement }: EvidenceProps) => (
       <Text size='xs' c='dimmed'>
         SecLists の順位
       </Text>
-      <Text size='sm'>{judgement.rank === null ? '該当なし' : `${judgement.rank.toLocaleString()}位 / 110,000件`}</Text>
+      <Text size='sm'>{judgement.rank === null ? '該当なし' : `${formatRank(judgement.rank)} / 110,000件`}</Text>
+    </Stack>
+    <Stack gap={4}>
+      <Text size='xs' c='dimmed'>
+        alterx のラベル一覧
+      </Text>
+      <Text size='sm'>{judgement.isLabel ? '登録あり' : '該当なし'}</Text>
     </Stack>
     <Stack gap={4}>
       <Text size='xs' c='dimmed'>

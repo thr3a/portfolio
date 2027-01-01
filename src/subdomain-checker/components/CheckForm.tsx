@@ -13,11 +13,14 @@ const DEFAULT_CANDIDATE_TEXT = [
   'mail',
   'gitlab',
   'admin',
-  'grafana-dev',
-  'jenkins-stg',
-  'kanri2',
   'airflow',
-  'tanaka',
+  'eks',
+  'grafana-stg',
+  'grafana-prd',
+  'web05',
+  'webstaging',
+  'dev-kanri',
+  'kanri.dev',
   'x7k2p'
 ].join('\n');
 

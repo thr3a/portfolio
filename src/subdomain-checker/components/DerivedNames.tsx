@@ -1,14 +1,16 @@
 import { Group, ScrollArea, Select, SimpleGrid, Stack, Text } from '@mantine/core';
 import { useMemo, useState } from 'react';
-import { deriveNames } from '../judge';
+import { deriveNames } from '../derivation';
+import type { Dictionary } from '../types';
 
 type DerivedNamesProps = {
   name: string;
+  dictionary: Dictionary;
 };
 
-export const DerivedNames = ({ name }: DerivedNamesProps) => {
+export const DerivedNames = ({ name, dictionary }: DerivedNamesProps) => {
   const [pattern, setPattern] = useState<string | null>(null);
-  const derivedNames = useMemo(() => deriveNames(name), [name]);
+  const derivedNames = useMemo(() => deriveNames(name, dictionary), [name, dictionary]);
   const patterns = useMemo(() => [...new Set(derivedNames.map((derived) => derived.pattern))], [derivedNames]);
   const visible = pattern === null ? derivedNames : derivedNames.filter((derived) => derived.pattern === pattern);
 
