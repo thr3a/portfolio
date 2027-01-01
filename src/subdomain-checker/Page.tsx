@@ -35,9 +35,12 @@ const SubdomainCheckerPage = () => {
           <Stack gap={4}>
             <Title order={2}>サブドメイン推測チェッカー</Title>
             <Text size='sm' c='dimmed'>
-              候補をまとめて貼り付けると、推測されやすい順に並べます。入力内容は外部に送信しません。
+              攻撃にも使われる11万語の単語リストなどと照合し、サブドメイン名の見つかりやすさを判定します。管理画面や検証環境の名前の確認にどうぞ。
             </Text>
           </Stack>
+          <Alert color='blue' title='入力内容は外部に送信されません'>
+            判定はすべてお使いのブラウザ内で行います。入力したサブドメインがサーバーに送信・保存されることはありません。
+          </Alert>
           {error && <Alert color='red'>{error}</Alert>}
           <CheckForm
             loading={dictionary === null && error === null}

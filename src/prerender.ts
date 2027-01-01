@@ -47,7 +47,8 @@ const BIG_TECH_FIN_DESCRIPTION =
 const BIG_TECH_FIN_URL = 'https://turai.work/big-tech-fin';
 
 const SUBDOMAIN_CHECKER_TITLE = 'サブドメイン推測チェッカー';
-const SUBDOMAIN_CHECKER_DESCRIPTION = 'サブドメイン名の推測されやすさを判定する無料ツール。辞書攻撃対策。';
+const SUBDOMAIN_CHECKER_DESCRIPTION =
+  '攻撃にも使われる11万語の単語リストなどと照合し、サブドメイン名の見つかりやすさを判定する無料ツール';
 const SUBDOMAIN_CHECKER_URL = 'https://turai.work/subdomain-checker';
 
 const routeHeadMap: Record<string, PrerenderResult['head']> = {
