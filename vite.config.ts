@@ -16,7 +16,8 @@ export default defineConfig({
         '/knights-knaves',
         '/table2image',
         '/stock-rate',
-        '/big-tech-fin'
+        '/big-tech-fin',
+        '/subdomain-checker'
       ],
       renderTarget: '#root'
     })

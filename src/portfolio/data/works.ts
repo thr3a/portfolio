@@ -172,6 +172,13 @@ export const works: Work[] = [
     emoji: '🔐',
     featured: true
   },
+  {
+    title: 'サブドメイン推測チェッカー',
+    url: 'https://turai.work/subdomain-checker/',
+    description: 'サブドメイン名の推測されやすさを判定',
+    group: 'dev',
+    emoji: '🕵️'
+  },
   // {
   //   title: 'E-Paper Image tool',
   //   url: 'https://epaper.turai.work/',

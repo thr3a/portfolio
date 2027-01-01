@@ -46,6 +46,10 @@ const BIG_TECH_FIN_DESCRIPTION =
   'Google・Meta・Microsoft・Amazon・OracleのOCF/FCF/Capex(TTM)推移をSEC EDGARデータで可視化。米ビッグテックの設備投資と稼ぐ力がひと目でわかる';
 const BIG_TECH_FIN_URL = 'https://turai.work/big-tech-fin';
 
+const SUBDOMAIN_CHECKER_TITLE = 'サブドメイン推測チェッカー';
+const SUBDOMAIN_CHECKER_DESCRIPTION = 'サブドメイン名の推測されやすさを判定する無料ツール。辞書攻撃対策。';
+const SUBDOMAIN_CHECKER_URL = 'https://turai.work/subdomain-checker';
+
 const routeHeadMap: Record<string, PrerenderResult['head']> = {
   '/big-tech-fin': {
     title: BIG_TECH_FIN_TITLE,
@@ -59,6 +63,20 @@ const routeHeadMap: Record<string, PrerenderResult['head']> = {
       { type: 'meta', props: { name: 'twitter:card', content: 'summary' } },
       { type: 'meta', props: { name: 'twitter:title', content: BIG_TECH_FIN_TITLE } },
       { type: 'meta', props: { name: 'twitter:description', content: BIG_TECH_FIN_DESCRIPTION } }
+    ])
+  },
+  '/subdomain-checker': {
+    title: SUBDOMAIN_CHECKER_TITLE,
+    elements: new Set<HeadElement>([
+      { type: 'meta', props: { name: 'description', content: SUBDOMAIN_CHECKER_DESCRIPTION } },
+      { type: 'meta', props: { property: 'og:title', content: SUBDOMAIN_CHECKER_TITLE } },
+      { type: 'meta', props: { property: 'og:description', content: SUBDOMAIN_CHECKER_DESCRIPTION } },
+      { type: 'meta', props: { property: 'og:url', content: SUBDOMAIN_CHECKER_URL } },
+      { type: 'meta', props: { property: 'og:type', content: 'website' } },
+      { type: 'meta', props: { property: 'og:site_name', content: 'turai.work' } },
+      { type: 'meta', props: { name: 'twitter:card', content: 'summary' } },
+      { type: 'meta', props: { name: 'twitter:title', content: SUBDOMAIN_CHECKER_TITLE } },
+      { type: 'meta', props: { name: 'twitter:description', content: SUBDOMAIN_CHECKER_DESCRIPTION } }
     ])
   },
   '/stock-rate': {
