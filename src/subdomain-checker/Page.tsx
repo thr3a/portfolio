@@ -5,6 +5,7 @@ import { theme } from '../theme';
 import { AttackOrder } from './components/AttackOrder';
 import { CheckForm } from './components/CheckForm';
 import { JudgeLogic } from './components/JudgeLogic';
+import { OssCredits } from './components/OssCredits';
 import { ResultTable } from './components/ResultTable';
 import { useDictionary } from './hooks/useDictionary';
 import { judge, sortJudgements } from './judge';
@@ -62,6 +63,8 @@ const SubdomainCheckerPage = () => {
           <Divider />
           <AttackOrder />
           <JudgeLogic />
+          <Divider />
+          <OssCredits />
         </Stack>
       </Container>
     </MantineProvider>

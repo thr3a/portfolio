@@ -2,7 +2,7 @@ import { Anchor, Code, Stack, Text, Timeline, Title } from '@mantine/core';
 
 export const AttackOrder = () => (
   <Stack component='section' gap='sm'>
-    <Title order={3}>攻撃者はどの順で試すのか</Title>
+    <Title order={3}>攻撃者がサブドメイン総当たり攻撃で試す順番</Title>
     <Timeline active={1} bulletSize={28} lineWidth={2}>
       <Timeline.Item bullet='1' title='よくある名前を総当たりする'>
         <Stack gap='xs'>
